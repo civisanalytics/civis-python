@@ -26,6 +26,7 @@ v3.0.0 is scheduled for release in February 2027.
 - The property `feature_flags` at a `civis.APIClient` instance will be removed.
   `client.users.list_me()["feature_flags"]` should be used instead.
 - The method `get_database_credential_id` at `civis.APIClient` will be removed.
+- The `unquoted` parameter of `civis.io.civis_to_csv`, which has no effect, will be removed.
 - Some of the `list*` methods from various Civis API endpoints should have been named
   `get*`, because they return a singleton `civis.Response` object, as opposed to an array
   of such objects. These `list*` methods will be removed at v3.0.0. The corresponding
